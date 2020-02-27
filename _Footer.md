@@ -1,0 +1,1 @@
+Jobbade med model.rb idag. Fixade det sista med att logga in, validering och error-checking. Började med reviews.slim och hur formatet ska se ut. 
