@@ -1,1 +1,1 @@
-Jobbade med model.rb idag. Fixade det sista med att logga in, validering och error-checking. Började med reviews.slim och hur formatet ska se ut. 
+Jobbade med reviews och hur man ska se de idag. Själva informationen sparas på databasen och det var själva uppvisningen av all info som fixades. Det hjälptes med att skapa en till slim fil, show_all.slim, som visar dina reviews. Tanken är att reviewsen ska kunna tas bort. Fixade error message om man inte var inloggad (sessionen var lika med noll). 
