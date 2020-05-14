@@ -1,1 +1,3 @@
 Jobbade med reviews och hur man ska se de idag. Själva informationen sparas på databasen och det var själva uppvisningen av all info som fixades. Det hjälptes med att skapa en till slim fil, show_all.slim, som visar dina reviews. Tanken är att reviewsen ska kunna tas bort. Fixade error message om man inte var inloggad (sessionen var lika med noll). 
+
+veckan efter. Fixade en delete funktion som då kunde ta bort en review. Använde mig här av id av användaren så att ingen annan kunde komma in. Fungerade bra och smidigt att ta bort reviews. 
